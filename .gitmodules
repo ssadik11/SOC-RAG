@@ -1,0 +1,3 @@
+[submodule "soc-rag-defense"]
+	path = soc-rag-defense
+	url = https://github.com/ssadik11/soc-rag-defense.git
